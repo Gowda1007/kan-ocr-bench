@@ -1,0 +1,30 @@
+# Kannada OCR Benchmark & Script-Aware Error Audit — Default Configuration
+seed: 42
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  splits_dir: "data/splits"
+  results_dir: "results"
+
+datasets:
+  sarvam_bench:
+    hf_id: "sarvamai/indic-ocr-bench"
+    language_filter: "Kannada"
+    revision: "84ce7ce447456a92bcbf25f3c0a55d6a5a44a24b"
+
+tesseract:
+  lang: "kan"
+  psm: 6 # Assume uniform block of text; verify on dev/smoke test
+  oem: 3 # Default LSTM + Legacy
+  tessdata_source: "https://github.com/tesseract-ocr/tessdata_best/raw/4.1.0/kan.traineddata"
+
+metrics:
+  bootstrap_resamples: 1000
+  bootstrap_seed: 42
+  loop_ngram_n: 3
+  loop_min_repeats: 4 # Tune on dev only; placeholder for smoke test
+
+evaluation_log:
+  sarvam_locked_first_evaluated: "2026-11-27"
+  own_photos_locked_first_evaluated: null

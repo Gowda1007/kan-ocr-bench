@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Data (raw downloaded & large own_photos; keep manifests in data/splits/)
+data/raw/
+data/processed/
+data/own_photos/images/
+
+# Hugging Face / model caches
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.traineddata
+
+# OS / IDE / Logs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example

@@ -1,0 +1,143 @@
+{
+  "repo_id": "sarvamai/indic-ocr-bench",
+  "sha": "84ce7ce447456a92bcbf25f3c0a55d6a5a44a24b",
+  "card_data": {
+    "language": [
+      "as",
+      "bn",
+      "brx",
+      "doi",
+      "en",
+      "gu",
+      "hi",
+      "kn",
+      "ks",
+      "kok",
+      "mai",
+      "ml",
+      "mni",
+      "mr",
+      "ne",
+      "or",
+      "pa",
+      "sa",
+      "sat",
+      "sd",
+      "ta",
+      "te",
+      "ur"
+    ],
+    "license": "apache-2.0",
+    "size_categories": [
+      "10K<n<100K"
+    ],
+    "task_categories": [
+      "image-to-text",
+      "text-generation"
+    ],
+    "tags": [
+      "ocr",
+      "indic",
+      "document-understanding",
+      "multilingual"
+    ],
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "test/*"
+          },
+          {
+            "split": "small_representative",
+            "path": "small_representative/*"
+          }
+        ]
+      }
+    ]
+  },
+  "configs": [
+    "default"
+  ],
+  "splits": {
+    "default": {
+      "test": 6909,
+      "small_representative": 1173
+    }
+  },
+  "kannada_counts": {
+    "default/test": {
+      "total_rows": 6909,
+      "columns": [
+        "image",
+        "image_name",
+        "gt",
+        "language"
+      ],
+      "lang_col": "language",
+      "unique_langs": [
+        "Assamese",
+        "Bengali",
+        "Bodo",
+        "Dogri",
+        "English",
+        "Gujarati",
+        "Hindi",
+        "Kannada",
+        "Kashmiri",
+        "Konkani",
+        "Maithili",
+        "Malayalam",
+        "Manipuri",
+        "Marathi",
+        "Nepali",
+        "Odia",
+        "Punjabi",
+        "Sanskrit",
+        "Santhali",
+        "Sindhi",
+        "Tamil",
+        "Telugu",
+        "Urdu"
+      ],
+      "kannada_rows": 300
+    },
+    "default/small_representative": {
+      "total_rows": 1173,
+      "columns": [
+        "image",
+        "image_name",
+        "gt",
+        "language"
+      ],
+      "lang_col": "language",
+      "unique_langs": [
+        "Assamese",
+        "Bengali",
+        "Bodo",
+        "Dogri",
+        "English",
+        "Gujarati",
+        "Hindi",
+        "Kannada",
+        "Kashmiri",
+        "Konkani",
+        "Maithili",
+        "Malayalam",
+        "Manipuri",
+        "Marathi",
+        "Nepali",
+        "Odia",
+        "Punjabi",
+        "Sanskrit",
+        "Santhali",
+        "Sindhi",
+        "Tamil",
+        "Telugu",
+        "Urdu"
+      ],
+      "kannada_rows": 51
+    }
+  }
+}

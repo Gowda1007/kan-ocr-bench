@@ -1,0 +1,668 @@
+{
+  "mode": "strict",
+  "systems": {
+    "B0_raw": {
+      "mode": "strict",
+      "num_samples": 300,
+      "total_character_edits": 32925,
+      "categories": {
+        "independent_vowel": {
+          "count": 151,
+          "share": 0.004586180713743356
+        },
+        "vowel_sign": {
+          "count": 1681,
+          "share": 0.05105542900531511
+        },
+        "virama_conjunct": {
+          "count": 566,
+          "share": 0.017190584662110858
+        },
+        "anusvara_visarga": {
+          "count": 400,
+          "share": 0.012148823082763858
+        },
+        "consonant": {
+          "count": 3543,
+          "share": 0.10760820045558087
+        },
+        "numeral": {
+          "count": 1271,
+          "share": 0.03860288534548215
+        },
+        "mixed_script": {
+          "count": 18255,
+          "share": 0.5544419134396356
+        },
+        "punct_whitespace": {
+          "count": 3955,
+          "share": 0.12012148823082763
+        },
+        "other": {
+          "count": 3103,
+          "share": 0.09424449506454062
+        },
+        "block_level_failures": {
+          "count": 0,
+          "rate": 0.0
+        }
+      },
+      "top_confusion_pairs": [
+        {
+          "ref": "i",
+          "pred": "1",
+          "count": 703
+        },
+        {
+          "ref": "o",
+          "pred": "0",
+          "count": 595
+        },
+        {
+          "ref": "t",
+          "pred": "1",
+          "count": 506
+        },
+        {
+          "ref": "a",
+          "pred": "೩",
+          "count": 478
+        },
+        {
+          "ref": "e",
+          "pred": "0",
+          "count": 473
+        },
+        {
+          "ref": "l",
+          "pred": "1",
+          "count": 423
+        },
+        {
+          "ref": "a",
+          "pred": "8",
+          "count": 381
+        },
+        {
+          "ref": "e",
+          "pred": "6",
+          "count": 314
+        },
+        {
+          "ref": ".",
+          "pred": ",",
+          "count": 268
+        },
+        {
+          "ref": "s",
+          "pred": "8",
+          "count": 263
+        },
+        {
+          "ref": "n",
+          "pred": "1",
+          "count": 257
+        },
+        {
+          "ref": "ಂ",
+          "pred": "೦",
+          "count": 251
+        },
+        {
+          "ref": "s",
+          "pred": "5",
+          "count": 244
+        },
+        {
+          "ref": "o",
+          "pred": "೦",
+          "count": 237
+        },
+        {
+          "ref": "h",
+          "pred": "1",
+          "count": 196
+        },
+        {
+          "ref": "c",
+          "pred": "0",
+          "count": 195
+        },
+        {
+          "ref": "d",
+          "pred": "6",
+          "count": 193
+        },
+        {
+          "ref": "r",
+          "pred": "1",
+          "count": 185
+        },
+        {
+          "ref": "g",
+          "pred": "8",
+          "count": 184
+        },
+        {
+          "ref": "a",
+          "pred": "0",
+          "count": 176
+        }
+      ],
+      "worst_crops": [
+        {
+          "idx": 225,
+          "cer": 0.87374749498998,
+          "is_block_failure": false,
+          "ref": "To make room for additional genuine terms of the language it would be no disadvantage to cut down the number of Saṁskṛit words introduced. The proportion of Saṁskṛit to be admitted to a work of this kind must always be a matter of doubt and discretion. But pure ordinary Saṁskṛit expressions, such as",
+          "pred": "1 1 \"0 7286 7೦೦೫೩ 108 ೩೮೮101072೩1 687017೮ 107075 ೦8 10೮ 1೩0೩೮ 1£ ೪೦೪1616 ೫೦ 615೩61೪೩1೩ 6 10 ೮೫೬ 60%7/ 10೮ ೫೫70೮೯ -0(. 5೩/7510 ೪೦೯೧5 11107000000, 76 [॥೦0೦೫ಟ೦೧ ೦8 5ೂಗಾನೇೋ1! 11೦ ಓಂ ೩171111006. 80 ೩ 1೦೫೬ ೦೯ (115 1೧64 7005! ೩1%/೩]5 0೮ ೩ 27೩0೮7 ೦£ 6001 ೩೧೮ 615080001... 810 707೮ ೦೫೮107೩೫] 5೩17358710 ಉ೭ಐ೫೮5"
+        },
+        {
+          "idx": 254,
+          "cer": 0.8126984126984127,
+          "is_block_failure": false,
+          "ref": "ಷಡ್ಗುಣ shaḍ-guṇa. Six-fold, six times. 2, an assemblage of six qualities or properties. 3, the six acts or meas- ures to be practised by a king in his military capacity: sandhi, vigraha, yâna, âsana, dvaidhîbhâva, saṁśraya. 4, the six excellent attributes: aiśvarya, jñâna, yaśas, śrî, vairâgya, dhar",
+          "pred": "ಪಡ್ಚ 81180[-|111೩, . 01%-1010, 81% (111108, 9, ೩0 ೩590700180 08 81% ೧8110108 07 170)010104. . 8, 110 80) ೧015 01\" 11008- \"೩1168. 10 06 011000 1೪ ೩ 1110 11 119 11111101: ೯100೭11: 18820111, 112818, 2808, 08808, 11816010%818, 58115898, 4, 106 513% 61001108 ೩೬01100108: 81818178) 11818, 29188, ಕೇ! 181762"
+        },
+        {
+          "idx": 249,
+          "cer": 0.8061728395061728,
+          "is_block_failure": false,
+          "ref": "tation, extension. 2. the third of the three conditions or objects of regal power, exten- sion of power or revenue, or any indication of progression. 3. prosperity, success. 4. interest, usury ; especially returning the principal with a proportionate increment, as in the case of seed-corn lent. 5. a",
+          "pred": "1100, 6710051080. ಉ. 0ೌಂ 114 08 0೩6 ಟಿ76 0011005 ೧೯ 1]೮೮೬ ೦8 ೦8೩1 7೦೪೦೧, ಉ%೮೧- | 510೫ ೧ 7೧೦೯ ೨೯ 1೮1೮೫೦, ೦॥ ೬೫] 17010802 ೧8 7೯೦೬೯೮10. 3. ೫೦50೮೯11], 5000655. %. 110₹65ಓ 11501] ; ೮೫೫೦೮811] 60೯1113, 1೩0 ೧134/೩1 10% | ೩ 7೦॥೦೯!1೦11810 1116171೮01, ೩೬ 111 (30 ೮೩5೮ ೪18 2066-6611 1014. 5. ಖೂಣೊತೆಂಖ. ಉ. (101%) "
+        },
+        {
+          "idx": 222,
+          "cer": 0.8043165467625899,
+          "is_block_failure": false,
+          "ref": "ಳ್ವಂತಿನೆಯ ನೊತ್ತಿದಂಸಂಕುಂಕುಮಜಳಮಂ upon the woman's very prominent, ruddy goose like breasts, which moved, as though afraid and trembling, at the smiling rays of her moon like face, he threw, in haste, the red saffron water, reviving as the early dawn. ಉರುಳುತುರುಳುತಜಾಂಡಮಂಡಲಬಿರಿಯಲಗಿ ವುತ್ತಾಗಿವ ಹೊಗೆಗಳಹೂರ ಲಿ",
+          "pred": "ಳಶಿನೆಯ ಸೊ್ರಿದಂಸಂಕ ಮೊಳ್ಳಿಯ 1200 1110 ೪1೦00೩೧'೪ 1೮7] 0101011001, 1000] | ೬್ರ೦೦56 11೮ 1£೩5(5, 7೪1101: 170160, ೩5 ಓ೬001 . 011೦10 ೩೧೮ 1:603011೧, ೩೭ 0.0 5811118 1875 ೦8 . ಕೆ 116 1907 1110 0:06, 16 11769, 10 118810, 1110 700 5೩1/00 ೫೩1೦, 1091110 ೩ ಟಿ ೦೩/11 6497. ಸ ಉತ ತು ಹ್‌ ಶರಾಶ ಹೊಶೆಇರಿಯ ಅ) ಭಕಾತಿನ ಕೊಳೆಸಲ್‌"
+        },
+        {
+          "idx": 223,
+          "cer": 0.7853196527229677,
+          "is_block_failure": false,
+          "ref": "ಚತುರಾಸ್ಯ ನಿಘಂಟು ಕಳವಟ್ಟ ಜಾಣಿಗೆಯನೆಮ್ಮ | ತಿಳಿಯಂಗಳದೊಳುಗಿ ರಮೆಯನಿಕ್ಕುಂ ನಿಜದಿಂ || ಬಳರಿ ಮಹಾಕಾಳಯದಂ | ತಿಳಿ ಬಾಜಿಸಿಹೆಂಡು ಸರಸಕವಿಚತುರಾಸ್ಯ || ೧೧೩ || ಪಸುವೃತ್ತಿ ಛೇದೆಯೆಂತೊಡು | ಪಸಲೆನಸಜ್ ಸುಗಿ ಯಿ ನೆ ಬಸಂತಮದೆಜಸೆಂ || ದುಸಿಡೋರ್ಡೆ ಧರ್ಮಂ ಸಸಿಮಣಿ | ಯೊಸರ್ಗಲ್ ಪಿಂಜರಿಯ ಬೆಳ್ಳಿಯಿಲೆ ಚತುರಾಸ್ಯ || ೧೧೪ || ಅರ್ದಲೆಯುಂ ಮೂರುಮೆರ್ಡೆ | ಗಂ ತಾಂ ಸೋಡು",
+          "pred": "ಒ ಐ \"ಗ ತ | ಹಾ ೯ ಸಟ ಔರ ಬೃ ಜುಷ್ಕ್ಯೇ ಎ. ಉದ ಸ್ವ ಚ್ಟ ನ ಇ ಿ 8 ಕ ಇ ದ ತೆ ಟ್ಟ ತೆ 3 ಕ ಡ್ನ 1 ಕ ತ“ ಜ್‌ ಡೆ ಫ್ಟಿಸ್ಸೆ ಗ ಇ ಡಿ ಕ್ಡ ತ \"್ಗ ಸ ಕಳು ಟ್ರ ದ ದಾ ಟ್‌. . ಸತ ಶ್ಯ] 1 & ತ್ತೆ -ಸೌೇಾ ತ] ೪ ಸು ಕಷ್ಟ ತ ಹ 0 ತ ಗ 133111 ಕಿತ ಸತ್ತತ್ತತ್ತೆ 1338 4 3ಸಸಷ ಶ್ಯ ತರನು ಇದ್ದ ಟ್ಸೋ-' ತ ಡದ ಮು ಇ 6 ಶಾ ಸ | ಳೆ ತ್‌“ ಇ್ನ ಶಾ. ಗ್‌ ಸತ್ತೆ ಕ ಕುತ್ತ ಭತ್"
+        },
+        {
+          "idx": 208,
+          "cer": 0.7764705882352941,
+          "is_block_failure": false,
+          "ref": "ayaśa and pâpa of the kâvyasamaya (Kâvy. V, 18). ಅತ್ಯಾಕಾರ ati-âkâra. Contempt, blame.",
+          "pred": ". ಬ್ಪ 810 )6/08 0\" 1110 16117888108]. (೭817.71, 18). ಅತ್ಯಾಕಾರ 811-ಓ1:ಓ:೩. . (1011101171, 011711."
+        },
+        {
+          "idx": 261,
+          "cer": 0.7547169811320755,
+          "is_block_failure": false,
+          "ref": "Dreggy, Dreggish, a. ಮಷ್ಟಿನ, ಮಡ್ಡಿಯ, ಮಣ ಕಿನ, ಕೊಳ ಕಾದ.",
+          "pred": "೭8?, 26೭8158, ೩. ಮಸ್ಲಿನ್‌ ಬಿ ್ಪ್ಬಂ ' ಸೆ..ಹು ಗೆ"
+        },
+        {
+          "idx": 200,
+          "cer": 0.735632183908046,
+          "is_block_failure": false,
+          "ref": "See ಉದ್ಗಾರವಾಚಕ. ಉದ್ಗಾರವಾಚಕಚಿಹ್ನ ndgâra-vācaka-cihna. The sign of exclamation (B. 3, 5).",
+          "pred": "ಷಸ ಸಸ್ಯ ತಪಸು ಒಪ ಸ್ರ ಉಂಬ್ಲಾ ರವಾಚಕಚೆಹ್ನ ೫ಕರಿ೩-ಇ18೬8-1108. 7 502 ೦1 ಅರಾ: ಅ12ಹಾ81100 (ಔ. 3, 5)."
+        },
+        {
+          "idx": 234,
+          "cer": 0.7204301075268817,
+          "is_block_failure": false,
+          "ref": "ಕಚ್ಛಪ kaččha-pa. A tortoise. 2, one of the nine treasures of Kubêra. 3, a flat kind of still.",
+          "pred": "ಕಚ್ಚೈಪ 12800/-7. 4 00100. 9, ೦0೦ 01 ಟಂ 280 0005೯68 08 3862೩, 8, ೩ 08 3100 01 5011."
+        },
+        {
+          "idx": 227,
+          "cer": 0.7148114075436982,
+          "is_block_failure": false,
+          "ref": "•ಕುಂಬು² kumbu [kumbu] n. [[decay]] to become weak (a tree) (My. (Kitt.)) (KPN) [Ka. D1753] ಕುಂಬೆ kumbe [kumbe] n. [[arch.]] wall on a flat roof that serves as a balustrade [Ka. D2118] †ಕುಂಬುಡಿ kumbuḍi [kumbuḍi] n. [[plant]] Goomar teak, white teak Gmelina arborea Roxb. (Verbe- naceae) → food (Lush.)",
+          "pred": "*ಕುಂಬು2 10017200. [10017100] 11. [[0008)/] 10 0000870 ೪೦೩% (೩ 1170) (1/0. (811.)) (%_`01) 1೬. ೧1753] ಕುಂಬೆ 117106 [10017100] 11. [[೩[೦0.]] ೫1೩11 ೦೧ ೩ 1೩! 7೦೦೫ 018/ 5017105 ೩5 ೩ 0810511300 [10. 021181 'ಕುಂಬುಡಿ 1೭0001 [10110001] 1. 10138/] ೮೦೦0೩೯ 1081, ೪೫/೧11೮ 1088 (1111011110 (110700 8೦೫. (10(00- 800"
+        }
+      ]
+    },
+    "B1_opencv": {
+      "mode": "strict",
+      "num_samples": 300,
+      "total_character_edits": 35617,
+      "categories": {
+        "independent_vowel": {
+          "count": 242,
+          "share": 0.006794508240446978
+        },
+        "vowel_sign": {
+          "count": 2229,
+          "share": 0.0625824746609765
+        },
+        "virama_conjunct": {
+          "count": 775,
+          "share": 0.021759272257629785
+        },
+        "anusvara_visarga": {
+          "count": 371,
+          "share": 0.010416374203329871
+        },
+        "consonant": {
+          "count": 4409,
+          "share": 0.12378920178566415
+        },
+        "numeral": {
+          "count": 1272,
+          "share": 0.03571328298284527
+        },
+        "mixed_script": {
+          "count": 18255,
+          "share": 0.512536148468428
+        },
+        "punct_whitespace": {
+          "count": 4965,
+          "share": 0.13939972485049273
+        },
+        "other": {
+          "count": 3099,
+          "share": 0.08700901255018671
+        },
+        "block_level_failures": {
+          "count": 0,
+          "rate": 0.0
+        }
+      },
+      "top_confusion_pairs": [
+        {
+          "ref": "i",
+          "pred": "1",
+          "count": 634
+        },
+        {
+          "ref": "o",
+          "pred": "0",
+          "count": 607
+        },
+        {
+          "ref": ".",
+          "pred": ",",
+          "count": 550
+        },
+        {
+          "ref": "a",
+          "pred": "೩",
+          "count": 446
+        },
+        {
+          "ref": "t",
+          "pred": "1",
+          "count": 425
+        },
+        {
+          "ref": "e",
+          "pred": "6",
+          "count": 400
+        },
+        {
+          "ref": "e",
+          "pred": "0",
+          "count": 380
+        },
+        {
+          "ref": "l",
+          "pred": "1",
+          "count": 380
+        },
+        {
+          "ref": "a",
+          "pred": "8",
+          "count": 327
+        },
+        {
+          "ref": "s",
+          "pred": "8",
+          "count": 232
+        },
+        {
+          "ref": "n",
+          "pred": "1",
+          "count": 230
+        },
+        {
+          "ref": "o",
+          "pred": "೦",
+          "count": 222
+        },
+        {
+          "ref": "s",
+          "pred": "5",
+          "count": 217
+        },
+        {
+          "ref": "ಂ",
+          "pred": "೦",
+          "count": 184
+        },
+        {
+          "ref": "c",
+          "pred": "0",
+          "count": 172
+        },
+        {
+          "ref": "d",
+          "pred": "6",
+          "count": 170
+        },
+        {
+          "ref": "n",
+          "pred": "0",
+          "count": 166
+        },
+        {
+          "ref": "a",
+          "pred": "0",
+          "count": 159
+        },
+        {
+          "ref": "h",
+          "pred": "1",
+          "count": 154
+        },
+        {
+          "ref": "u",
+          "pred": "0",
+          "count": 149
+        }
+      ],
+      "worst_crops": [
+        {
+          "idx": 238,
+          "cer": 1.0909090909090908,
+          "is_block_failure": false,
+          "ref": "ಹತ್ತಿ hatti. 2. nearness, proximity. ಹತ್ತಿಗೆ ಅಯ್ದನ್ನು (Bp. 46, 8). cf. ಹತ್ತೆ.",
+          "pred": "ಲಭ್ಯ 1128111, 2 ಜಾವ ೨... 1306871655, 07೦೫1೧1” 46, 8). 0\" ಹತ್ತೆ, ? 070%17೩107. ಹತ್ತಿಗೆ ಅಯ್ತನ್ನು (೫, 44"
+        },
+        {
+          "idx": 200,
+          "cer": 0.9080459770114943,
+          "is_block_failure": false,
+          "ref": "See ಉದ್ಗಾರವಾಚಕ. ಉದ್ಗಾರವಾಚಕಚಿಹ್ನ ndgâra-vācaka-cihna. The sign of exclamation (B. 3, 5).",
+          "pred": "..... ೭ 1... ಕ್ರಿ. '_ _ 5೫1 ಉಂದ್ಸಾ' `ರವಾಚಶಚೆಹ್ನ ಔ088೩-ಇತಿರೆೊ8-ನಿ1578,. 7110 8122 01 ಅಡ್‌ ಅ12ಶಾೂ1107 (2. 5, 5)."
+        },
+        {
+          "idx": 225,
+          "cer": 0.87374749498998,
+          "is_block_failure": false,
+          "ref": "To make room for additional genuine terms of the language it would be no disadvantage to cut down the number of Saṁskṛit words introduced. The proportion of Saṁskṛit to be admitted to a work of this kind must always be a matter of doubt and discretion. But pure ordinary Saṁskṛit expressions, such as",
+          "pred": "* / 0 7216 7೦೦೫೩ 108 ೩೮೮11072೩1 671/೮ 107075 ೦8 1೮ 1೩೧ 0೩ ೮ 1£ ಉಂಭ16 16 ೫೦ 015೩6೪೩1(೩೮6 ॥0 ೮೫೬ 60% (030 ೧೪೫೯ -0೯. 5೩/5110 ೪೦೯೧5 11107000000, 76 0£೦೧೦೫ಟ೦೧ 08 5೩/3581 1(₹0 ಉಂ ೩6171100006 8೦ ೩ 1೦೧ ೦. (116 ಹ 7005! ೩1%/೩]5 %ಂ ೩ 27೩೮: 01 6ೆಂಟ॥ ೩೧೦ 615086002.. ಔ0॥ 07೮ ೦೫೮1/3೩17 5೩17358711 ಉ೭0೫೮551005, 500%"
+        },
+        {
+          "idx": 223,
+          "cer": 0.8437253354380426,
+          "is_block_failure": false,
+          "ref": "ಚತುರಾಸ್ಯ ನಿಘಂಟು ಕಳವಟ್ಟ ಜಾಣಿಗೆಯನೆಮ್ಮ | ತಿಳಿಯಂಗಳದೊಳುಗಿ ರಮೆಯನಿಕ್ಕುಂ ನಿಜದಿಂ || ಬಳರಿ ಮಹಾಕಾಳಯದಂ | ತಿಳಿ ಬಾಜಿಸಿಹೆಂಡು ಸರಸಕವಿಚತುರಾಸ್ಯ || ೧೧೩ || ಪಸುವೃತ್ತಿ ಛೇದೆಯೆಂತೊಡು | ಪಸಲೆನಸಜ್ ಸುಗಿ ಯಿ ನೆ ಬಸಂತಮದೆಜಸೆಂ || ದುಸಿಡೋರ್ಡೆ ಧರ್ಮಂ ಸಸಿಮಣಿ | ಯೊಸರ್ಗಲ್ ಪಿಂಜರಿಯ ಬೆಳ್ಳಿಯಿಲೆ ಚತುರಾಸ್ಯ || ೧೧೪ || ಅರ್ದಲೆಯುಂ ಮೂರುಮೆರ್ಡೆ | ಗಂ ತಾಂ ಸೋಡು",
+          "pred": "ಮಾ \" \" ` ` ಈ | | ಸ ' ಸ್ಥ ಕಿ ೬ 8 ಹಾ ನ್ಯ ಡಿ ಮಾ ಮ ಮಾ ಇ 1 ನ್‌ ಸ್‌ ತ್ತ ತ ಜು ಹ ಇ ತ್ಯ ಕ ಸ “೯ * \"೯ ಸ್ಟೆ ಸೆ *್ಕೆ ಕಸ್ಟ ಲ ಇ ಗ ಜ್ರ ಹಂ ತ್ಯ ಊಉ ಭಾ ಲ್ಲ ಇ ಎಲ್ಲಿ ೇ) ಗ ಹಾ ಇ ಶ್ರಿ ೫ ಆಾ ಗ ಗ ್ನ ಣಿ -ತ್ಡಿ ಜ್ಯ ವ್‌ ಸ ಕ ೫ ಬತ ಗ] ಹಾ 4 ೧ ಲೃಗ್ಸಿ ಎಷ್ಟೆ ಸದಸ ತ್ಟಿ ಬ 2 ಸ್‌%ೂ್ಗಿ ಇಗ್ಲೂ ಖು ಹ] ಸ ತೇ ಇ 0 ಕ್ಸ ಇತ್ತಾ ಜಸ್ಸಿ ೦%ಿಸುಳ್ತಿ ಇತತ ೫ ಉಕ್ತಿ"
+        },
+        {
+          "idx": 222,
+          "cer": 0.8258992805755395,
+          "is_block_failure": false,
+          "ref": "ಳ್ವಂತಿನೆಯ ನೊತ್ತಿದಂಸಂಕುಂಕುಮಜಳಮಂ upon the woman's very prominent, ruddy goose like breasts, which moved, as though afraid and trembling, at the smiling rays of her moon like face, he threw, in haste, the red saffron water, reviving as the early dawn. ಉರುಳುತುರುಳುತಜಾಂಡಮಂಡಲಬಿರಿಯಲಗಿ ವುತ್ತಾಗಿವ ಹೊಗೆಗಳಹೂರ ಲಿ",
+          "pred": "ಲ್ಲಿ ನಯ್‌ ಸೊಶ್ರಿದಂಸಂ ೫5 ಮೊಲ | 10707 116 ೪೦೫1೩೧'೪ ೫61] 01011111001, 10061] ಕ್ರ೦೦56 1186 1£೩5ಟ, 1111011 170166, ೩5 (100? | 0/1010ೃ ೩೧6 1/60/1110, ೩ಓ 016 51711೧ 1875 08 - .: 0£ 11000 1110 0೬06, 110 18:೮೪, 11 112510, ಟಂ 766 100 ೪1೩1೦, 1611111 ೩5 ಟಿ16 0೩ಗೆ]' 04%1. - ಉಶ್‌ ಛ್‌'ಶು ಕಛ್‌ ಶಡಾಂಶ ವಶ ಅಅರಿಯ ಲೌ. ಭಕ"
+        },
+        {
+          "idx": 249,
+          "cer": 0.8,
+          "is_block_failure": false,
+          "ref": "tation, extension. 2. the third of the three conditions or objects of regal power, exten- sion of power or revenue, or any indication of progression. 3. prosperity, success. 4. interest, usury ; especially returning the principal with a proportionate increment, as in the case of seed-corn lent. 5. a",
+          "pred": "(೩1100, ೧೦೧೪1೧೫. 2. 0೩0 ಟಕೆ 0? ಟಂ 1366 6010111005 ೦೯ ೦11]೮೬ ೦? ₹೮8೩1 ೦10೧, ಲ60- | 5100 ೦? ]೧೫೦೯ ೦೯ 1೮೪೮೧೪೮೦, ೦೯ ೫37 10010೩000% 1 ೯೦8೯೦100, 3. [91056111]7, 500655. 4, 80107054, ೭501] ; 6590088113 ೯೦೫೯0183 (6 0೧ಡಬೆ ೫10 | ೩. 7೦೦೫1೦೫೩೪೮ 11107611614, 25 111 30 ೮೩56 08 5660-0011 1004, 8. ಣೊ. ॥. (1141) 10£"
+        },
+        {
+          "idx": 261,
+          "cer": 0.7924528301886793,
+          "is_block_failure": false,
+          "ref": "Dreggy, Dreggish, a. ಮಷ್ಟಿನ, ಮಡ್ಡಿಯ, ಮಣ ಕಿನ, ಕೊಳ ಕಾದ.",
+          "pred": "| 7:6887, 2688158, ೩. ಮ್‌ಸ್ಲಿಸ ವ್‌, ಮೇ ೬ ..ನೆ ಸುಗೆ '"
+        },
+        {
+          "idx": 254,
+          "cer": 0.7746031746031746,
+          "is_block_failure": false,
+          "ref": "ಷಡ್ಗುಣ shaḍ-guṇa. Six-fold, six times. 2, an assemblage of six qualities or properties. 3, the six acts or meas- ures to be practised by a king in his military capacity: sandhi, vigraha, yâna, âsana, dvaidhîbhâva, saṁśraya. 4, the six excellent attributes: aiśvarya, jñâna, yaśas, śrî, vairâgya, dhar",
+          "pred": "ಪಡ್ಚ £9 8280-5818. ಔ1ಸ-8010, ೩% 111108, 2 ೩೧ 85807118 9 01 81% ೧೩111168 0೭ )0)91008, ಶೈ 1106 8ಟು 005 0\" ೫]608- 1:69 10 ಗಿ 01ಡಂ1೧೦0 %॥ ಡ %!ಸ0 311 115 91111099 600604/0: 862681, ೪1೩% ೩, 2828, ಓ೬೩8, 01816810%6ಳಕ್ಯ 8838/8)8, 4, 186 81೬ 90611626 ೩0100108: 9119878 ಸಸಿ, 78ನ, ನೇಕ, ೯೩೩೧6678, 001೩ (20. 8, 48)"
+        },
+        {
+          "idx": 234,
+          "cer": 0.7419354838709677,
+          "is_block_failure": false,
+          "ref": "ಕಚ್ಛಪ kaččha-pa. A tortoise. 2, one of the nine treasures of Kubêra. 3, a flat kind of still.",
+          "pred": "ಕಚ್ಚಪ ೬೩೩0 ೩-78- 4 101100, 9, ೦೩ 01 ಯ 2120 8084898 0 ೫೬)ಿಕೇಒ 8, ೩ 845 1126 01 61111,"
+        },
+        {
+          "idx": 294,
+          "cer": 0.7212121212121212,
+          "is_block_failure": false,
+          "ref": "Hla.). ಭಿಂದಮಾಲ bhindamāla. = ಪಿಂಡಿಪಾಲ, ಪಿಂಡಿವಾಳ, ಭಿಂಡಿಮಾಲ, ಭಿಂಡಿ ವಾಲ, ಭಿನ್ನಿಪಾಲ. a short javelin or arrow thrown from the hand; an iron-bound club, used as a weapon.",
+          "pred": "ಮ ್ಸೀ( ` ಭಿನ್ನವರಾಲ 11108111818, -- ನಿಣ್ಣಿಹಾಲ, ಪಿಣ್ನೆವಾಳ್ಕ, ಭಿಣ್ಜಿಮಾಲ, ಭಿಣ್ನಿ - ವಾಲ್ಕ ಭಿನ್ನಿಪಾಲ. 6 5101! 1606111 0% 0110 010೫ 1101 ೫ ಗಿಂ; 071 1707-ಶಿಂಜ706 0, ೫೨೦0 03 6 ೫60ಥಂ೫. 4 |"
+        }
+      ]
+    },
+    "M1_indic_ocr": {
+      "mode": "strict",
+      "num_samples": 300,
+      "total_character_edits": 11920,
+      "categories": {
+        "independent_vowel": {
+          "count": 47,
+          "share": 0.003942953020134228
+        },
+        "vowel_sign": {
+          "count": 1138,
+          "share": 0.09546979865771812
+        },
+        "virama_conjunct": {
+          "count": 400,
+          "share": 0.03355704697986577
+        },
+        "anusvara_visarga": {
+          "count": 114,
+          "share": 0.009563758389261745
+        },
+        "consonant": {
+          "count": 2181,
+          "share": 0.18296979865771812
+        },
+        "numeral": {
+          "count": 2131,
+          "share": 0.1787751677852349
+        },
+        "mixed_script": {
+          "count": 2602,
+          "share": 0.21828859060402683
+        },
+        "punct_whitespace": {
+          "count": 1099,
+          "share": 0.0921979865771812
+        },
+        "other": {
+          "count": 2208,
+          "share": 0.18523489932885906
+        },
+        "block_level_failures": {
+          "count": 0,
+          "rate": 0.0
+        }
+      },
+      "top_confusion_pairs": [
+        {
+          "ref": "ā",
+          "pred": "<",
+          "count": 78
+        },
+        {
+          "ref": "ə",
+          "pred": "<",
+          "count": 52
+        },
+        {
+          "ref": "â",
+          "pred": "�",
+          "count": 48
+        },
+        {
+          "ref": "û",
+          "pred": "�",
+          "count": 32
+        },
+        {
+          "ref": "ೞ",
+          "pred": "ಲ",
+          "count": 25
+        },
+        {
+          "ref": "Ś",
+          "pred": "<",
+          "count": 25
+        },
+        {
+          "ref": "ವ",
+          "pred": "ನ",
+          "count": 24
+        },
+        {
+          "ref": "â",
+          "pred": "<",
+          "count": 24
+        },
+        {
+          "ref": "ಡ",
+          "pred": "ಣ",
+          "count": 24
+        },
+        {
+          "ref": "ೆ",
+          "pred": "ಿ",
+          "count": 23
+        },
+        {
+          "ref": "ಿ",
+          "pred": "ೆ",
+          "count": 22
+        },
+        {
+          "ref": "ಡ",
+          "pred": "ದ",
+          "count": 22
+        },
+        {
+          "ref": "c",
+          "pred": "<",
+          "count": 22
+        },
+        {
+          "ref": "-",
+          "pred": "–",
+          "count": 21
+        },
+        {
+          "ref": "ು",
+          "pred": "ಿ",
+          "count": 19
+        },
+        {
+          "ref": "ĕ",
+          "pred": "<",
+          "count": 19
+        },
+        {
+          "ref": "ೊ",
+          "pred": "ೋ",
+          "count": 18
+        },
+        {
+          "ref": "ṇ",
+          "pred": "<",
+          "count": 18
+        },
+        {
+          "ref": "ś",
+          "pred": "<",
+          "count": 17
+        },
+        {
+          "ref": "ೀ",
+          "pred": "ಿ",
+          "count": 16
+        }
+      ],
+      "worst_crops": [
+        {
+          "idx": 222,
+          "cer": 0.8719424460431655,
+          "is_block_failure": false,
+          "ref": "ಳ್ವಂತಿನೆಯ ನೊತ್ತಿದಂಸಂಕುಂಕುಮಜಳಮಂ upon the woman's very prominent, ruddy goose like breasts, which moved, as though afraid and trembling, at the smiling rays of her moon like face, he threw, in haste, the red saffron water, reviving as the early dawn. ಉರುಳುತುರುಳುತಜಾಂಡಮಂಡಲಬಿರಿಯಲಗಿ ವುತ್ತಾಗಿವ ಹೊಗೆಗಳಹೂರ ಲಿ",
+          "pred": "` * `ಸ್` (s) + `వ` (va) + `ం` (anusvara) = `స్వ` * `తి` (ti) * `ని` (ni) * `య` (ya) * `సూ` (s<0xC5><0xAB>) * `త్తి` (tti) - conjunct consonant * `దం` (da<0xE1><0xB9><0x81>) * `సం` (sa<0xE1><0xB9><0x81>) * `జు` (ju) * `ం` (anusvara) * `జు` (ju) * `మ` (ma) * `జ` (ja) * `ళ` (<0xE1><0xB8><0xB7>a) * `మం`"
+        },
+        {
+          "idx": 274,
+          "cer": 0.7664233576642335,
+          "is_block_failure": false,
+          "ref": "ಕುರು kuru. (=ಕುರ 1). N. of a people and their country (Bp. 6, 18). 2, Kuru, the ancestor of both Pâṇḍu and Dhṛitarâshṭra (Šmd. 136. 291).",
+          "pred": "ಕುರು kura. (= ಕುರ 1). N. of a people and their country (Bp. 6, 18). 2, Kuru, the ancestor of both P<0xC4><0x81><0xE1><0xB9><0x87><0xE1><0xB8><0x8D>u and Dhr<0xC4><0xAB>tar<0xC4><0x81>sh<0xE1><0xB9><0xAD>ra (<0xC5><0x9A>md. 136. 291)."
+        },
+        {
+          "idx": 223,
+          "cer": 0.7190213101815311,
+          "is_block_failure": false,
+          "ref": "ಚತುರಾಸ್ಯ ನಿಘಂಟು ಕಳವಟ್ಟ ಜಾಣಿಗೆಯನೆಮ್ಮ | ತಿಳಿಯಂಗಳದೊಳುಗಿ ರಮೆಯನಿಕ್ಕುಂ ನಿಜದಿಂ || ಬಳರಿ ಮಹಾಕಾಳಯದಂ | ತಿಳಿ ಬಾಜಿಸಿಹೆಂಡು ಸರಸಕವಿಚತುರಾಸ್ಯ || ೧೧೩ || ಪಸುವೃತ್ತಿ ಛೇದೆಯೆಂತೊಡು | ಪಸಲೆನಸಜ್ ಸುಗಿ ಯಿ ನೆ ಬಸಂತಮದೆಜಸೆಂ || ದುಸಿಡೋರ್ಡೆ ಧರ್ಮಂ ಸಸಿಮಣಿ | ಯೊಸರ್ಗಲ್ ಪಿಂಜರಿಯ ಬೆಳ್ಳಿಯಿಲೆ ಚತುರಾಸ್ಯ || ೧೧೪ || ಅರ್ದಲೆಯುಂ ಮೂರುಮೆರ್ಡೆ | ಗಂ ತಾಂ ಸೋಡು",
+          "pred": "ಚತುರಾಸ್ಯನಿಘಂಟು ಲಾಕಮೆ ಲಾಕುಳಮಂತದು | ಕಾಕಮೆನಲ್ ಕಾಗೆ ವಾಟಮೆನೆ ಬಾಡಗನುದು || ಕೋಕಮೆ ಪೋಣವರ್ಕಿವೆಸ ಟೀಕೆನೆ ಟಿಪ್ಪಣಮೆನಿಪ್ಪು ದೆಲೆ ಚತುರಾಸ್ಯ || ೧೧೮ || ಕುಸಲಂ ಕೌಶಲ್ಯಂ ಪರ | ವಸವೆಂಬುದು ಪಾರವಶ್ಯವೆಂದೆನಿಪರ್ಧಂ || ಪಿಸುಣಮೆನೆ ಶೂನ್ಯಂ | ವಿಸಸನಮೆನೆ ವೈಶನನದೆಲೆ ಚತುರಾಸ್ಯ || ೧೧೯ || ವಿಷಮಂ ವೈಷಮ್ಯಂ ಮಾ | ಹಿಷಮೆನೆ ಮಹಿಷಾಭಿಧಾನವೆಂದಾದುದು ವಿ || ದ್ವಿಪ"
+        },
+        {
+          "idx": 0,
+          "cer": 0.6959247648902821,
+          "is_block_failure": false,
+          "ref": "ಕಿಂಚಿತ್ತೂ - ಸ್ವಲ್ಪವೂ, ಕೊಂಚವೂ. ಕೆಟಲ್ - ಕಾಫಿ ಸಂಗ್ರಹಿಸಿಡುವ ಸಾಧನ. ಗದರಿಸು (ಕ್ರಿ) - ಅಬ್ಬರಿಸು. ಪಿತೃ - ತಂದೆ. ರಾಗಮಾಲಿಕೆ - ಸಂಗೀತ ಸಾಧನ. ವೃಥಾ - ನಿಷ್ಕಾರಣವಾಗಿ, ವ್ಯರ್ಥವಾಗಿ. ಸೂರೆ - ಕೊಳ್ಳೆ, ಲೂಟಿ. ಕುಚೋದ್ಯ - ಕಿಡಿಗೇಡಿತನ, ಅಪಹಾಸ್ಯ. ಕ್ಲೇಶ - ದುಃಖ, ನೋವು. ಪಾದರಕ್ಷೆ - ಚಪ್ಪಲಿ. ಪೈಕಿ (ಅ) - ಸಂಬಂಧದಲ್ಲಿ. ವಿಲಾಪ - ಅಳುವಿಕೆ. ಸತ್ಯಸಂಧ - ನ",
+          "pred": "ಕಿಂಚಿತ್ತೂ - ಸ್ವಲ್ಪವೂ, ಕೊಂಚವೂ. ಕುಚೋದ್ಯ - ಕಿಡಿಗೇಡಿತನ, ಅಪಹಾಸ್ಯ. ಕೆಟಲ್ - ಕಾಫಿ ಸಂಗ್ರಹಿಸಿಡುವ ಸಾಧನ. ಕ್ಲೇಶ - ದುಃಖ, ನೋವು. ಗದರಿಸು (ಕ್ರಿ) - ಅಬ್ಬರಿಸು. ಪಾದರಕ್ಷೆ - ಚಪ್ಪಲಿ. ಪಿತೃ - ತಂದೆ. ಪೈಕಿ (ಅ) - ಸಂಬಂಧದಲ್ಲಿ. ರಾಗಮಾಲಿಕೆ - ಸಂಗೀತ ಸಾಧನ. ವಿಲಾಪ - ಅಳುವಿಕೆ. ವೃಥಾ - ನಿಷ್ಕಾರಣವಾಗಿ, ವ್ಯರ್ಥವಾಗಿ. ಸತ್ಯಸಂಧ - ನಿಜವನ್ನು ನುಡಿಯುವವನು. ಸ"
+        },
+        {
+          "idx": 295,
+          "cer": 0.6763565891472868,
+          "is_block_failure": false,
+          "ref": "viviparous ಮರಿಹಾಕುವ, ಈಯುವ, ಮರಿಗಳನ್ನು ಹೆರುವ void space ಖಾಲಿ ಸ್ಥಳ volatilization ಬಾಷ್ಪೀಕರಣ, ಆವಿಗೊಳಿಸುವಿಕೆ volunteer plants ತಾವಾಗಿ ಬೆಳೆದ ಅನಪೇಕ್ಷಿತ ಸಸ್ಯಗಳು W wage ಕೂಲಿ, ಸಂಬಳ, ಪಗಾರ warm blooded animal ಬಿಸಿರಕ್ತದ ಪ್ರಾಣಿ waste management ನಿರುಪಯುಕ್ತ ನಿರ್ವಹಣೆ wasteland ನಿರುಪಯೋಗ ಜಮೀನು, ಬಂಜರು ಭೂಮಿ water applica",
+          "pred": "viviparous void space volatilization volunteer plants ಮರಿಹಾಕುವ, ಈಯುವ, ಮರಿಗಳನ್ನು ಹೆರುವ ಖಾಲಿ ಸ್ಥಳ ಬಾಷ್ಪೀಕರಣ, ಆವಿಗೊಳಿಸುವಿಕೆ ತಾವಾಗಿ ಬೆಳೆದ ಅನಪೇಕ್ಷಿತ ಸಸ್ಯಗಳು W wage warm blooded animal waste management wasteland water application efficiency water application rate water balance water compaction water conse"
+        },
+        {
+          "idx": 254,
+          "cer": 0.5936507936507937,
+          "is_block_failure": false,
+          "ref": "ಷಡ್ಗುಣ shaḍ-guṇa. Six-fold, six times. 2, an assemblage of six qualities or properties. 3, the six acts or meas- ures to be practised by a king in his military capacity: sandhi, vigraha, yâna, âsana, dvaidhîbhâva, saṁśraya. 4, the six excellent attributes: aiśvarya, jñâna, yaśas, śrî, vairâgya, dhar",
+          "pred": "ಷಡ್ಭು ಣ sha<0xE1><0xB8><0x8D>-gu<0xE1><0xB9><0x87>a. Six-fold, six times. 2, an assemblage of six qualities or properties. 3, the six acts or meas- ures to be practised by a king in his military capacity: sandh<0xC4><0xAB>, vigraha, y<0xC4><0x81>na, <0xC4><0x81>sana, dvaidh<0xC4><0xAB>bh<0xC4><0x81>"
+        },
+        {
+          "idx": 264,
+          "cer": 0.5859840954274353,
+          "is_block_failure": false,
+          "ref": "ಅರಮರೆ aramare [əraməre] n. [mind] hesitation in speaking out everything [Ka. D3605(a)] ☞ ಅರೆಮರೆ (aremare) •ಅರಮೆ¹ arame [ərəme] adv. [quan.] a little [Ka. D229] ಅರಮೆ² arame [ərəme] n. [love] love, affection [Ka. D381] ☞ ಅರುಮೆ (arume) °ಅರರಿ arari [ərəri] n. [arch.] door, leaf of door [Sk.] •ಅರಲ್ aral ",
+          "pred": "ಅರಮರೆ aramare [<0xC4><0x81>ram<0xC4><0x93>re] n. [[mind]] hesitation in speaking out everything [Ka. D3605(a)] ॥ ಅರೆಮರೆ (aremare) •ಅರಮೆ� arame [<0xC4><0x81>r<0xC4><0x93>me] adv. [[quan.]] a little [Ka. D229] ಅರಮೆ� arame [<0xC4><0x81>r<0xC4><0x93>me] n. [[love]] love, affection [Ka. D381] ॥ ಆರುಮೆ (ar"
+        },
+        {
+          "idx": 4,
+          "cer": 0.50920245398773,
+          "is_block_failure": false,
+          "ref": "- ನ್ಯಾಯಾಲಯಕ್ಕೆ ಮನವರಿಕೆ ಮಾಡಿದ್ದರೆ ಯಾವುದೇ ಮೂಲಕವಾಗಲಿ (ಅತ್ಯಲ್ಪ ಮೊತ್ತದ ಹಾನಿಪೂರಿತವನ್ನು ಲಾಭಗಳಿಗಾಗಿಯಾಗಲಿ ಪರಿಹಾರವನ್ನು ನೀಡತಕ್ಕದ್ದಲ್ಲ. ಪ್ರಕರಣದಲ್ಲಿ ಹಾನಿಪೂರ್ತಿ ಹೊರತುಪಡಿಸಿ) ಅಥವಾ",
+          "pred": "- ನ್ಯಾಯಾಲಯಕ್ಕೆ ಮನವರಿಕೆ ಮಾಡಿದ್ದರೆ ಯಾವುದೇ ಪ್ರಕರಣದಲ್ಲಿ ಹಾನಿಪೂರ್ತಿ ಮೂಲಕವಾಗಲಿ (ಅತ್ಯಲ್ಪ ಮೊತ್ತದ ಹಾನಿಪೂರ್ತಿಯನ್ನು ಹೊರತುಪಡಿಸಿ) ಅಥವಾ ಲಾಭಗಳಿಗಾಗಿಯಾಗಲಿ ಪರಿಹಾರವನ್ನು ನೀಡತಕ್ಕದ್ದಲ್ಲ."
+        },
+        {
+          "idx": 209,
+          "cer": 0.44210960032962504,
+          "is_block_failure": false,
+          "ref": "ನಾಗವಾನ್ nāga-vān. = ನಾಗ No. 17. the 10th karaṇa or astrono- mical period. ನಾಗವಾಲಿ nāgavāli = ನಾಗವಲಿ. (My.). ನಾಗವಾಸ nāga-vāsa. abode of snakes or of the Nāgas. 2, = ನಾಗ No. 11 (My.). ನಾಗವಾಸವಿದ್ದವರು ನಾಗಲೋಕಕ್ಕೆ ಹೋದಾರೇ? (Prv.). ನಾಗವೇಣಿ nāga-vēṇi. a woman with snake-like tresses (My.). 2, N. (My.). ನಾಗಶಯ",
+          "pred": "ನಾಗವಾನ್ n<0xC4><0x81>ga-v<0xC4><0x81>n. = ನಾಗ No. 17. the 10th kara<0xE1><0xB9><0x87>a or astrono- mical period. ನಾಗವಾಲಿ n<0xC4><0x81>gav<0xC4><0x81>ll = ನಾಗವಲಿ. (My.). ನಾಗವಾಸ n<0xC4><0x81>ga-v<0xC4><0x81>sa. abode of snakes or of the N<0xC4><0x81>gas. 2, = ನಾಗ No. 11 (My.). ನಾಗವಾಸವಿದ್ದವರು ನಾಗಲೋಕಕ್ಕ"
+        },
+        {
+          "idx": 234,
+          "cer": 0.3870967741935484,
+          "is_block_failure": false,
+          "ref": "ಕಚ್ಛಪ kaččha-pa. A tortoise. 2, one of the nine treasures of Kubêra. 3, a flat kind of still.",
+          "pred": "ಕಚ್ಛಪ ka<0xC4><0x8D><0xC4><0x8D>ha-pa. A tortoise. 2, one of the nine treasures of Kub<0xC4><0x93>ra. 3, a flat kind of still."
+        }
+      ]
+    }
+  }
+}
